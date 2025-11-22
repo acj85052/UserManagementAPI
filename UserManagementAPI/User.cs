@@ -1,0 +1,1 @@
+public record User(string Username, int Userage);
